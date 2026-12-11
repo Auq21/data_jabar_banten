@@ -1,0 +1,11 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.httr-oauth
+.DS_Store
+.quarto
+data/gadm41_IDN_2.*
+output/
+.Rhistory
+.RData
